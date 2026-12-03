@@ -1,7 +1,7 @@
 {
     "name": "opencontent/ocinigui-ls",
     "description": "Opencontent Extensions INI Gui",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -14,6 +14,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "deprecated" },
         "ezpublish-legacy-extension-name": "ocinigui"
     }
 }
